@@ -42,8 +42,8 @@
 | **Storage** | ទំហំទំនេរយ៉ាងតិច 2 GB |
 
 ---
-
 ## 💬 ផ្តល់មតិ និងទំនាក់ទំនង (Feedback & Support)
 ប្រសិនបើអ្នកជួបបញ្ហាបច្ចេកទេស ឬចង់ស្នើបន្ថែមមុខងារថ្មីៗ សូមជ្រើសរើសខាងក្រោម៖
-* 🛠️ **រាយការណ៍បញ្ហា / ស្នើមុខងារ៖** [ចុចទីនេះដើម្បីបង្កើត Issue](https://github.com/lyychinlong-dev/rakz-dubbing-tool/issues/new/choose)
-* 🔑 **ទិញ License Key ឬសាកសួរព័ត៌មាន៖** ទាក់ទងមកកាន់ម្ចាស់កម្មវិធីផ្ទាល់ [@Bon_Thenvireak](https://t.me/Bon_Thenvireak)
+- 🛠️ **រាយការណ៍បញ្ហា / ស្នើមុខងារ៖** [ចុចទីនេះដើម្បីបង្កើត Issue](https://github.com/lyychinlong-dev/rakz-dubbing-tool/issues/new/choose)
+- 🎬 **វីដេអូណែនាំរបៀបប្រើប្រាស់៖** [ចូលទៅមើលវីដេអូលើ Telegram](https://t.me/reaktool)
+- 🔑 **ទិញ License Key ឬសាកសួរព័ត៌មាន៖** ទាក់ទងមកកាន់ម្ចាស់កម្មវិធីផ្ទាល់ [@Bon_Thenvireak](https://t.me/Bon_Thenvireak)
