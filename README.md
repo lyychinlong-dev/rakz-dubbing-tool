@@ -1,3 +1,5 @@
+<img width="1774" height="887" alt="IMG_1658" src="https://github.com/user-attachments/assets/ba858c9c-ae0e-464a-9e72-de7a61fe36c2" />
+
 <div align="center">
 
 # 🎙️ RAKZ Dubbing Tool v2.0
