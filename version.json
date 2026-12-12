@@ -1,5 +1,5 @@
 {
   "version": "2.0.21",
-  "notes": "RAKZ Dubbing Tool v2.0.21 - Fast 16x Edge-TTS (no Overflow), Silero VAD long-video BGM, accurate long-video Transcribe, story-context Khmer Translate, and 100% Preview-matched Export.",
+  "notes": "RAKZ Dubbing Tool v2.0.21 - Fast 16x Edge-TTS (in-RAM PyAV), Silero VAD long-video Isolate BGM, and drift-free multi-chunk Transcribe.",
   "download_url": "https://github.com/lyychinlong-dev/rakz-dubbing-tool/releases/download/v2.0.21/RAKZ-Patch-v2.0.21.zip"
 }
