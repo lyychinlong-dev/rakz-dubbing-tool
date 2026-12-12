@@ -1,5 +1,5 @@
 {
-  "version": "2.0.22",
-  "notes": "RAKZ Dubbing Tool v2.0.22 - Fixed in-app auto-updater wait/replace bug, plus fast Edge-TTS, Silero VAD BGM, accurate Transcribe, and Preview-matched Export.",
-  "download_url": "https://github.com/lyychinlong-dev/rakz-dubbing-tool/releases/download/v2.0.22/RAKZ-Updater-v2.0.22.exe"
+  "version": "2.0.23",
+  "notes": "RAKZ Dubbing Tool v2.0.23 - Added free offline UVR-MDX-NET AI vocal removal for Isolate BGM, fixed Ollama streaming/300s timeout, and improved updater file replacement.",
+  "download_url": "https://github.com/lyychinlong-dev/rakz-dubbing-tool/releases/download/v2.0.23/RAKZ-Updater-v2.0.23.exe"
 }
