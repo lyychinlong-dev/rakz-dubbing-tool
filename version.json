@@ -1,5 +1,5 @@
 {
-  "version": "2.0.21",
-  "notes": "RAKZ Dubbing Tool v2.0.21 - Fast 16x Edge-TTS (in-RAM PyAV), Silero VAD long-video Isolate BGM, and drift-free multi-chunk Transcribe.",
-  "download_url": "https://github.com/lyychinlong-dev/rakz-dubbing-tool/releases/download/v2.0.21/RAKZ-Patch-v2.0.21.zip"
+  "version": "2.0.22",
+  "notes": "RAKZ Dubbing Tool v2.0.22 - Fixed in-app auto-updater wait/replace bug, plus fast Edge-TTS, Silero VAD BGM, accurate Transcribe, and Preview-matched Export.",
+  "download_url": "https://github.com/lyychinlong-dev/rakz-dubbing-tool/releases/download/v2.0.22/RAKZ-Updater-v2.0.22.exe"
 }
