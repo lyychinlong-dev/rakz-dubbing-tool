@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "notes": "RAKZ Dubbing Tool v2.0.0 - Initial Release with HWID Activation & Auto-Update",
-  "download_url": "https://github.com/lyychinlong-dev/rakz-dubbing-tool/releases/download/v2.0.0/RAKZ-Dubbing-Tool-win-x64.zip"
+  "version": "2.0.1",
+  "notes": "RAKZ Dubbing Tool v2.0.1 - Fixed rounded subtitle box on long videos, watermark static/position matching Video Preview, and anti-clock tampering security.",
+  "download_url": "https://github.com/lyychinlong-dev/rakz-dubbing-tool/releases/download/v2.0.1/RAKZ-Dubbing-Tool-win-x64.zip"
 }
