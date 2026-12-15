@@ -1,5 +1,5 @@
 {
-  "version": "2.0.25",
-  "notes": "RAKZ Dubbing Tool v2.0.25 - Fixed Free Google 429 rate-limit + natural Khmer, NLLB-200 GTX 1050 Ti int8_float16 fallback, Ollama num_ctx/think/rescue optimization, and in-app 0-100% update.",
-  "download_url": "https://github.com/lyychinlong-dev/rakz-dubbing-tool/releases/download/v2.0.25/RAKZ-Patch-v2.0.25.zip"
+  "version": "2.0.26",
+  "notes": "RAKZ Dubbing Tool v2.0.26 - Gemini Web Workspace (Isolated Profiles + All SRT + AI Recap), Premium & GPU UI, <1s Instant Startup, Auto-Cut Recap Video, and Fast STT / Batched BGM / 24x TTS / NVENC Export.",
+  "download_url": "https://github.com/lyychinlong-dev/rakz-dubbing-tool/releases/download/v2.0.26/RAKZ-Patch-v2.0.26.zip"
 }
